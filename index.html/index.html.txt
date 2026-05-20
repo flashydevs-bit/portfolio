@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roblox Scripter For Hire</title>
+
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0b0f1a;
+color: white;
+}
+
+header {
+height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+background: linear-gradient(to bottom, rgba(0,0,0,0.6), #0b0f1a),
+url('https://images.unsplash.com/photo-1550745165-9bc0b252726f');
+background-size: cover;
+background-position: center;
+}
+
+header h1 {
+font-size: 55px;
+margin: 0;
+}
+
+header p {
+font-size: 18px;
+opacity: 0.8;
+max-width: 700px;
+}
+
+.button {
+background: #6cc7ff;
+color: black;
+padding: 12px 20px;
+border-radius: 8px;
+margin-top: 15px;
+text-decoration: none;
+font-weight: bold;
+}
+
+section {
+padding: 60px 20px;
+max-width: 1000px;
+margin: auto;
+}
+
+h2 {
+color: #6cc7ff;
+margin-bottom: 10px;
+}
+
+.card {
+background: #121a2b;
+padding: 20px;
+margin: 10px 0;
+border-radius: 12px;
+}
+
+ul {
+line-height: 1.8;
+}
+
+footer {
+text-align: center;
+padding: 30px;
+opacity: 0.6;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Roblox Scripter For Hire</h1>
+<p>I script high-quality systems and mechanics in Roblox Studio — from combat to full game systems.</p>
+<a class="button" href="#about">View My Work</a>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+Hey, I’m <b>Flashydfx</b>. I specialize in scripting systems and mechanics in Roblox Studio.
+I focus on clean code, optimized systems, and scalable game frameworks.
+</div>
+</section>
+
+<section>
+<h2>What I Can Make</h2>
+<div class="card">
+<ul>
+<li>Combat systems</li>
+<li>Sword systems</li>
+<li>Inventory systems</li>
+<li>Placement/build systems</li>
+<li>Simulator systems</li>
+<li>NPC AI</li>
+<li>Datastores</li>
+<li>UI systems</li>
+<li>Weather systems</li>
+<li>Vehicle systems</li>
+<li>Bug fixes & optimization</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Example Projects</h2>
+<div class="card">
+<ul>
+<li>Sword combat system with combos + blocking</li>
+<li>Building placement system</li>
+<li>Loot & inventory system</li>
+<li>Ocean / weather system</li>
+<li>Simulator mechanics framework</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Pricing</h2>
+<div class="card">
+<b>Small systems:</b> 5k – 20k Robux<br>
+<b>Medium systems:</b> 20k – 75k Robux<br>
+<b>Large systems:</b> 75k+ Robux
+</div>
+</section>
+
+<section>
+<h2>Contact</h2>
+<div class="card">
+Add your Discord or Roblox here so people can hire you.<br><br>
+Example: <b>Discord: yourname#0000</b>
+</div>
+</section>
+
+<footer>
+© 2026 Flashydfx — Roblox Scripter Portfolio
+</footer>
+
+</body>
+</html>
